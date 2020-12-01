@@ -7,7 +7,7 @@ Usually Facebook apps need to go through a review process. But since this is har
 Being in development mode has it's own limitations, but at the current time this works for the contact synchronisation. Unfortunately Facebook can at any time change their api or limit access.
 
 Let start the creation progress: go to: https://developers.facebook.com/apps
-Click the Create app button
+Click the Create App button
 
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/add_new_app.png)
