@@ -29,7 +29,7 @@ You can name the app "Disciple.Tools integration
 
 You should be on the "Add a Product screen." Click Set Up on the "Facebook Login" box
 
-![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/products.png)
+![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/app_products.png)
 
 Choose the Other option
 
