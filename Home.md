@@ -16,7 +16,7 @@ What do you need your app to do?
 
 Select your option and click continue
 
-![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/create_app_name.png)
+![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/create_an_app.png)
 
 
 
