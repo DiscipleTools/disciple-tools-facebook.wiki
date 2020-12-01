@@ -13,6 +13,7 @@ Click the Add new app button
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/add_new_app.png)
 
 What do you need your app to do?
+
 Select your option and click continue
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/create_app_name.png)
