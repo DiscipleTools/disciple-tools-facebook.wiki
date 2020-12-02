@@ -76,6 +76,7 @@ In Settings > Basic: Get the APP ID and the APP SECRET
 Enter the APP ID and the APP SECRET in on the first tab and click Login with Facebook
 
 
+
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/login.png)
 
 Hit continue on this page:
