@@ -68,7 +68,7 @@ Save Changes
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/save_changes.png)
 
 In Settings > Basic: Get the APP ID and the APP SECRET
-
+Privacy Policy URL is required
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/app_ids.png
 )
 
@@ -100,7 +100,7 @@ Click Save Pages Settings
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/save_pages_settings.png)
 
 Enter the APP ID and the APP SECRET in on the first tab and click Login with Facebook
-Privacy Policy URL is required
+
 
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/login.png)
