@@ -39,7 +39,7 @@ On the left click settings under Facebook Login
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/other_type.png)
 
-In the Valid OAuth Redirect URIs field add: http://localhost/dt/wp-json/dt_facebook/v1/auth
+In the Valid OAuth Redirect URIs field add: http://example.com/wp-json/dt_facebook/v1/auth
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/oauth_redirect.png)
 
@@ -47,7 +47,7 @@ Save Changes
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/save_changes.png)
 
-Click Settings on the left (right under Dashboard) and then Basic. In the App Domains box put: http://localhost/dt
+Click Settings on the left (right under Dashboard) and then Basic. In the App Domains box put: http://example.com/
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/app_domain.png)
 
@@ -59,7 +59,7 @@ Choose Website.
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/platforms.png)
 
-In "Site URL" put: http://localhost/dt
+In "Site URL" put: http://example.com
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/site_url.png)
 
@@ -138,7 +138,7 @@ Once logged in. Click Add New Monitor
 
 Monitor type: HTTP(s)
 Friendly Name: Facebook Cron
-Url: http://localhost/dt/wp-json/dt_facebook/v1/dt-public/cron
+Url: http://example.com/wp-json/dt_facebook/v1/dt-public/cron
 Monitoring Interval: 5 mins
 
 ![](https://github.com/DiscipleTools/disciple-tools-facebook/blob/master/includes/assets/ur_fields.png)
