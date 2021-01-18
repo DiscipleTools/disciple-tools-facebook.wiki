@@ -4,4 +4,7 @@ This could be because you are using uptimerobot.com or another service to ping t
 
 Go to the Facebook Plugin Settings  ( WP-Admin > Extensions > Facebook ) and check the `Disable wp-cron for Facebook` box. **Click Update.**
 
+
+Doing this will prevent more duplicates from occurring, but will not fix all previous occurrences. 
+
 This option is available with the Facebook Plugin version 0.3.2 on newer.
